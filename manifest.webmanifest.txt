@@ -1,0 +1,32 @@
+{
+ "name": "MyStack Premium",
+ "short_name": "MyStack",
+ "description": "Organise tes journées",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b0c16",
+ "theme_color": "#100a08",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "jaquette.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "MyStack Premium"
+  }
+ ]
+}
